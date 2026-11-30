@@ -1,0 +1,5 @@
+.metadata/
+**/target/
+**/node_modules/
+**/dist/
+Quiz_Web_Project/src/main/resources/application.properties
